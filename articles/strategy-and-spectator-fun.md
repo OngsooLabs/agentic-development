@@ -20,6 +20,16 @@ Ask separately whether players enjoyed making choices and whether they wanted to
 
 A special ability may use a brief voice cue, a readable anticipation beat, restrained camera motion, an effect, impact sound, and a recovery beat. The sequence should reinforce gameplay information without blocking the next decision or overstaying its welcome.
 
+## Measure decision value without mistaking it for fun
+
+A deterministic battle simulator can help isolate whether choices affect outcomes. Compare baseline and context-aware policies using the same opponent sets, seeds, rules, and data version. Separate the contribution of opponent information, choice timing, and current battle state rather than relying on a single aggregate improvement.
+
+When changing a rule, first introduce it with neutral parameters and compare existing outputs. Then change the data and measure the intended effect. This separates implementation regressions from balance changes.
+
+If a proposed effect changes win rates or match duration without materially improving the primary decision-value metric, preserve the negative finding and stop tuning unless there is a new hypothesis. A narrow matchup target can pass while alternate decks, encounter difficulty, or other match formats remain outside their acceptance ranges. Report each separately and retain the version of each measurement.
+
+A simulated policy is only as representative as its assumptions. It does not establish whether a human enjoys reading the opponent or making repeated decisions. Match duration in simulation is also not a direct measure of fatigue.
+
 ## Limits
 
 This is a validation framework, not a claim that any specific presentation sequence improves retention. Audio assets, timing, and camera movement still require actual in-game testing.
