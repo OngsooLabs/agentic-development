@@ -36,6 +36,16 @@ The review should compare the cost of keeping the product available with the evi
 
 Do not declare a product successful merely because its infrastructure is stable, or unsuccessful merely because one short observation window is quiet. State what was observed, how much evidence exists, and what remains unknown.
 
+## Retirement is different from hibernation
+
+When a service no longer needs to remain usable for a demand test, retirement may be more appropriate than retaining a small live runtime. A static public presence can be retained independently of the application.
+
+Inventory resources and dependencies before deleting anything. Decide explicitly what data must be retained, what may be destroyed, and whether restoration is required. Preserve source, schema migrations, dependency requirements, build definitions, a platform-neutral rebuild runbook, and any required credentials in appropriate storage outside the repository. Disable obsolete deployment workflows without necessarily deleting their definitions.
+
+After migration, compare the static bundle and representative routes against the expected behavior. Check residual resources across applicable regions and global services, delayed charges, pending deletions, and subscriptions. Preserve unrelated services and DNS records.
+
+Distinguish four outcomes: the old runtime is gone, the replacement static site works, future billing is reconciled, and a new runtime can be rebuilt. The last outcome requires its own rehearsal. A rebuild runbook does not restore intentionally deleted historical data, and a resource inventory does not establish a final invoice.
+
 ## Report cost and demand separately
 
 An infrastructure reduction is an operational outcome. Demand validation is a product-learning outcome. A lower monthly bill can buy more time to learn, but it does not establish market demand or profitability. Likewise, preserving a service at low cost does not imply a commitment to continue investing in it.
