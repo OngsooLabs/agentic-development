@@ -165,3 +165,11 @@ Use checks proportionate to impact. A wording change and a data-integrity change
 **Optimize the cost of producing an acceptable result, including verification and rework—not the number of agents or the apparent cheapness of one call.**
 
 Related: [Context Architecture](context-architecture-for-solo-agent-development.md) · [Benchmark Design](benchmarking-quality-performance-and-reliability.md)
+
+## Plan for a temporarily unavailable reviewer
+
+Separate broad discovery from deeper independent reasoning. If a preferred reviewer is unavailable, an alternate read-only worker can examine the same bounded question, but its result must be accepted on its evidence rather than its model name.
+
+Record requested and observed execution settings where available, the review scope, findings, omissions, and whether execution was complete or partial. A partial execution may still contain useful findings; it is not proof that every acceptance criterion was checked. Keep the final decision with the coordinating agent and verify fixes in the actual project.
+
+This fallback pattern provides a way to continue within a budget or availability constraint. It does not establish equivalent reviewer accuracy or lower total cost without comparison.
