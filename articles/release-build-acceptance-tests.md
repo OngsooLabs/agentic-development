@@ -24,6 +24,24 @@ A purchase flow has multiple independent outcomes: store approval, server-side e
 
 A client success message does not prove that the authoritative entitlement was granted once to the correct account. A missing response is not necessarily a rejection, so recovery should reconcile the original operation rather than invent a new one.
 
+## Separate engine export from platform release
+
+An engine-generated native project or archive is an input to a platform build, not the finished release artifact. Record its source revision, configuration, and hash. Then resolve native dependencies, compile and archive, sign, export, inspect, and preserve the resulting artifact and symbols before any store upload.
+
+When evaluating another CI provider, identify which steps it can replace and which inputs still have to be produced elsewhere. Compare dependency availability, signing, secret handling, reproducibility, retry behavior, and artifact retention before migrating. A plausible workflow design is not evidence that the replacement pipeline works.
+
+## Compatibility includes gameplay semantics
+
+A multiplayer message format can remain byte-for-byte compatible while its interpretation changes. For example, if an old client considers a level part of progression but a new client considers it practice-only, matching the two may produce incompatible eligibility or start conditions.
+
+Version the relevant gameplay contract as well as the wire layout. Validate matchmaking, invitations, session entry, catalog and progression rules, and the update prompt. Test supported older clients explicitly; don't infer their compatibility from a successful build of the new client.
+
+## External readiness is not an application test
+
+A store submission, a request for review information, a public advertising declaration file, a provider's crawler verification, actual ad availability, a completed viewing event, and authoritative reward settlement are distinct states. An HTTP success response from a website or a provider's test callback does not prove that a user can watch an ad and receive a reward.
+
+When a reviewer asks for information, distinguish missing documentation or test access from an actual product defect. Supply the evidence that answers the request; rebuild only when a change to the artifact is needed. Track provider and store acceptance separately from technical verification.
+
 ## Report evidence by environment
 
 | Evidence | Supports | Does not establish |
