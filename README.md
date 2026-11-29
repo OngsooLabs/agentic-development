@@ -10,6 +10,8 @@ These articles turn development observations and design discussions into general
 
 | Question | Article |
 | --- | --- |
+| What should be measured after a game soft launch? | [What to Validate After a Game Soft Launch](articles/soft-launch-validation.md) |
+| How can survey incentives avoid influencing store reviews? | [Keep Rewarded In-App Surveys Separate from Store Reviews](articles/rewarded-surveys-and-store-reviews.md) |
 | Why should auto-battle strategy and combat spectacle be evaluated separately? | [Strategy Can Be Fun While Auto-Battle Is Boring](articles/strategy-and-spectator-fun.md) |
 | How can generated 2D character poses stay consistent in a game? | [Consistent AI-Generated 2D Characters Need an Art Contract](articles/consistent-ai-generated-2d-character-art.md) |
 | How can a feature-complete game still fail its gameplay test? | [When a Feature-Complete Game Still Isn't Fun](articles/feature-complete-but-not-fun.md) |
