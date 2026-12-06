@@ -10,6 +10,9 @@ These articles turn development observations and design discussions into general
 
 | Question | Article |
 | --- | --- |
+| How can combat effects communicate mechanics clearly? | [Combat Effects Are a Visual Language, Not Just Decoration](articles/combat-effects-as-visual-language.md) |
+| How can localization preserve gameplay behavior? | [Localization as a Behavior-Preserving Refactoring](articles/localization-as-behavior-preserving-refactoring.md) |
+| Why should missing operational metrics never be treated as zero? | [Missing Analytics Data Is Not Zero](articles/analytics-missing-data-and-ai-interpretation.md) |
 | What should be measured after a game soft launch? | [What to Validate After a Game Soft Launch](articles/soft-launch-validation.md) |
 | How can survey incentives avoid influencing store reviews? | [Keep Rewarded In-App Surveys Separate from Store Reviews](articles/rewarded-surveys-and-store-reviews.md) |
 | Why should auto-battle strategy and combat spectacle be evaluated separately? | [Strategy Can Be Fun While Auto-Battle Is Boring](articles/strategy-and-spectator-fun.md) |
