@@ -156,6 +156,12 @@ A task budget can set a default call limit, define what evidence justifies an ex
 
 Compare total effort: preparing the handoff, waiting, reviewing, integrating, rerunning checks, and repairing mistakes. Fewer calls are not automatically better, and more agents do not automatically create parallel progress. Optimize for an acceptable result within an explicit resource budget.
 
+## Delegate implementation with a bounded review loop
+
+A coordinating agent can prepare a scoped plan, assign implementation to a worker, inspect the changes and test evidence, and request a bounded correction when needed. If repeated corrections fail, take over or stop with an explicit unresolved result rather than extending the loop indefinitely.
+
+Keep high-risk changes under the appropriate owner's direct control or independent review. An exhausted usage budget can be a reason to pause or choose an authorized alternative, not a reason to skip acceptance criteria. Record the actual division of work separately from the intended policy. A documented delegation loop does not demonstrate lower cost without measurement.
+
 ## Avoid process inflation
 
 An orchestration layer should help execute the permitted work, not repeatedly reopen decisions already settled for that scope. Revisit a decision when new evidence exposes a material problem, not merely because another agent joined.
