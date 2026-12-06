@@ -42,6 +42,14 @@ A store submission, a request for review information, a public advertising decla
 
 When a reviewer asks for information, distinguish missing documentation or test access from an actual product defect. Supply the evidence that answers the request; rebuild only when a change to the artifact is needed. Track provider and store acceptance separately from technical verification.
 
+## Diagnose identity-provider failures across boundaries
+
+An account-deletion flow may require recent authentication, provider token revocation, server acceptance, and eventual deletion. Treat each as an observable step. A successful initial request does not prove that the provider accepted the credential or that the server completed deletion.
+
+If a platform-specific SDK path fails, narrow the failing step using minimally scoped diagnostic events rather than repeatedly changing unrelated settings. Redact sensitive fields and avoid recording credentials or raw tokens. A platform-native alternative may be appropriate when supported by the provider, but verify its actual behavior and preserve the security requirements of the original operation.
+
+Check the native build, real-device provider interaction, server request status, and final authorized deletion separately. A single successful account does not establish correctness for every provider, purchase history, or device.
+
 ## Report evidence by environment
 
 | Evidence | Supports | Does not establish |
