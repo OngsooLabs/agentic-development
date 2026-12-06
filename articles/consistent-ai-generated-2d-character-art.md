@@ -18,6 +18,12 @@ A background should support character readability rather than compete for attent
 
 A shared character style does not automatically create convincing combat. Timing, anticipation, impact, recovery, camera movement, and sound still need their own integration checks. Separate approval of the concept sheet, pose consistency, in-engine animation, and final gameplay presentation.
 
+## Keep the style authority separate from its derivatives
+
+An art bible can serve as the source of truth for required constraints, preferred treatments, and permitted exceptions across characters, cards, interfaces, environments, and effects. Derive reference boards and external-generation instructions from that source rather than maintaining contradictory copies.
+
+Approve a representative asset in context before expanding a whole category. Preserve original images, provenance, and usage conditions; generate game-specific copies for cropping, transparency, scale, and color correction. Check that external assets may be used as AI inputs before providing them to an image service. Reproducible import steps make later changes easier to compare without destroying source material.
+
 ## Limits
 
 Generated pose sheets can still require manual cleanup, rigging, or redraws. This workflow does not establish that a particular image model can guarantee pixel-perfect pose alignment.
