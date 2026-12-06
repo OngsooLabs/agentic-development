@@ -24,6 +24,12 @@ Check three boundaries independently: the client created the intended event, the
 
 If acquisition is too small, do not diagnose gameplay from nonexistent player sessions. If players arrive but quit before the tutorial ends, investigate that journey. If the core journey works but people do not return, test a retention hypothesis before funding a large content expansion.
 
+## Separate acquisition tests from market evidence
+
+When the available audience is too small, investigate acquisition and measurement before concluding that gameplay or monetization needs redesign. Low-cost discovery experiments may include store listing improvements and suitable community outreach. Track their results rather than assuming they will produce installs.
+
+Installations by the development team or invited acquaintances can be useful for checking instrumentation and flows. Label them as such; they are not automatically representative market demand. Delay retention judgments and large content investments until the relevant evidence is available.
+
 ## Limits
 
 This is a measurement design, not a report of any game's performance. Event logs do not establish motivation without complementary observation or feedback.
