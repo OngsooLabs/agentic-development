@@ -21,6 +21,12 @@ A representative Unity screen may look consistent across several Play Mode resol
 
 A passing automated test suite supports only the cases it exercised. It does not by itself verify authentication, purchases, advertising, multiplayer sessions, or store-submitted builds. Track these checks independently, and avoid reporting the entire interface as release-ready based on screenshots or Editor tests alone.
 
+## Compare artwork inside the actual information layout
+
+For a card interface, compare fit, fill, and subject-aware framing inside the same card bounds. Filling the artwork area may cut off a meaningful weapon or effect, while fitting the whole source may make its subject too small. Keep the text area and minimum readable type size independent of the artwork adjustment. Check the longest description, additional warnings, and the smallest reused card view.
+
+Capture representative states with stable inputs, including crowded HUDs, transitions, and accelerated playback. Check gameplay outcome equivalence separately when changing presentation code. Test-only state injection should not modify saved player progress. Record source versions and capture-process failures; a large screenshot count is not itself a quality score.
+
 ## Limits
 
 This is a workflow pattern, not evidence that a particular AI tool saves time or produces better UI than manual design. A rendered mockup alone cannot validate touch usability.
