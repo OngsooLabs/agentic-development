@@ -30,6 +30,12 @@ If a proposed effect changes win rates or match duration without materially impr
 
 A simulated policy is only as representative as its assumptions. It does not establish whether a human enjoys reading the opponent or making repeated decisions. Match duration in simulation is also not a direct measure of fatigue.
 
+## Promote an experimental rule without changing its meaning
+
+When an experimental match format becomes a shared gameplay implementation, compare the old and new implementations under the same seeds, choices, and starting conditions. Compare intermediate state transitions as well as the winner: participants, starting and ending resources, elimination, and ties.
+
+Check that an intentionally incorrect rule causes the relevant test to fail. When extending campaign content, also compare established encounters before and after the addition. Different simulated decision policies can help reveal difficulty sensitivity, but they do not establish the abilities or preferences of human players.
+
 ## Limits
 
 This is a validation framework, not a claim that any specific presentation sequence improves retention. Audio assets, timing, and camera movement still require actual in-game testing.
