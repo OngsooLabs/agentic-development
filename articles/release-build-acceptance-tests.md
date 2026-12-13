@@ -50,6 +50,12 @@ If a platform-specific SDK path fails, narrow the failing step using minimally s
 
 Check the native build, real-device provider interaction, server request status, and final authorized deletion separately. A single successful account does not establish correctness for every provider, purchase history, or device.
 
+## Verify toolchain upgrades before publishing
+
+A native dependency installation can succeed while the subsequent archive fails because generated dependency targets use an obsolete platform minimum. Inspect the actual generated project and apply necessary compatible changes after dependency generation. Do not infer compatibility from a package installation or a static configuration check.
+
+Run a non-uploading build first, then verify native compilation, archive, signing, artifact inspection, store processing, and device behavior separately. A fix committed after a failed build is not a successful build. A debug-signed mobile test package is not a store release candidate.
+
 ## Report evidence by environment
 
 | Evidence | Supports | Does not establish |
