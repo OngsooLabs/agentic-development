@@ -30,6 +30,12 @@ When the available audience is too small, investigate acquisition and measuremen
 
 Installations by the development team or invited acquaintances can be useful for checking instrumentation and flows. Label them as such; they are not automatically representative market demand. Delay retention judgments and large content investments until the relevant evidence is available.
 
+## Separate regional availability from demand
+
+Adding regions to a store configuration is an acquisition experiment, not evidence of increased reach or retention. Track the decision, submission, approval, actual availability, and installation as separate states. Check applicable regional obligations and product availability before expansion.
+
+Compare acquisition cohorts by region, platform, and release period rather than treating newly available markets as equivalent to existing ones. If no paid promotion is planned, measure organic discovery separately and retain the uncertainty associated with a small audience.
+
 ## Limits
 
 This is a measurement design, not a report of any game's performance. Event logs do not establish motivation without complementary observation or feedback.
