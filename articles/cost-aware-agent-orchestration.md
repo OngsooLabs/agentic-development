@@ -162,6 +162,10 @@ A coordinating agent can prepare a scoped plan, assign implementation to a worke
 
 Keep high-risk changes under the appropriate owner's direct control or independent review. An exhausted usage budget can be a reason to pause or choose an authorized alternative, not a reason to skip acceptance criteria. Record the actual division of work separately from the intended policy. A documented delegation loop does not demonstrate lower cost without measurement.
 
+## Separate shared operating rules from project-specific exceptions
+
+A common delegation policy can be maintained in one shared configuration while product repositories retain their particular constraints. Before removing duplicated rules, confirm which tools actually load the shared configuration and how local overrides are resolved. A documented priority does not prove that every execution followed it. Keep the change small and verify observed behavior rather than creating another layer of orchestration solely to manage the policy.
+
 ## Avoid process inflation
 
 An orchestration layer should help execute the permitted work, not repeatedly reopen decisions already settled for that scope. Revisit a decision when new evidence exposes a material problem, not merely because another agent joined.
