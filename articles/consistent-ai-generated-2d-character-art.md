@@ -24,6 +24,12 @@ An art bible can serve as the source of truth for required constraints, preferre
 
 Approve a representative asset in context before expanding a whole category. Preserve original images, provenance, and usage conditions; generate game-specific copies for cropping, transparency, scale, and color correction. Check that external assets may be used as AI inputs before providing them to an image service. Reproducible import steps make later changes easier to compare without destroying source material.
 
+## Inspect pose silhouettes and rigid geometry
+
+A pose sheet should communicate state even when its details disappear at the intended display size. Compare filled silhouettes for idle, attack, hit, and defeat. A hit pose may need a different torso angle, support leg, or arm placement rather than a small facial change. Keep the scale, facing direction, ground reference, and separation between poses consistent.
+
+Inspect character-relative left and right when placing asymmetric marks or costume parts. Verify joint motion and the geometry of rigid objects: a straight sword should have a continuous blade and grip axis. When requesting a localized correction, compare the entire result with the approved reference because the generation process may change unrelated features.
+
 ## Limits
 
 Generated pose sheets can still require manual cleanup, rigging, or redraws. This workflow does not establish that a particular image model can guarantee pixel-perfect pose alignment.
