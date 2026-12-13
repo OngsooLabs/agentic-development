@@ -69,6 +69,12 @@ Specify withdrawal semantics explicitly. Blocking future visits and refreshes do
 
 For local tests, separate account-private storage from a minimal shared publication store. Two simulated accounts can exercise publishing, visiting, updating, and withdrawal without rebuilding the entire production database. This validates the scenario in that local environment, not the live service's access rules or cross-device behavior.
 
+## Preserve value across unit migrations
+
+If a game changes the displayed currency unit without intending to change purchasing power, transform balances, costs, and rewards together. Compare representative progression calculations before and after the conversion. Mark the stored unit so a repeated load and save does not apply the conversion twice.
+
+Test older clients that might overwrite the marker or rewrite migrated state. A successful forward migration does not establish backward write compatibility. Also distinguish a local test purchase from an atomic server-authorized transaction, especially if inventory and currency persist separately.
+
 ## Test the transitions that a happy-path fake hides
 
 Useful local tests target ambiguous outcomes and changes of identity, not only successful button presses. The following is a proposed test map, not an executed result set.
