@@ -20,6 +20,12 @@ Validate answers against the questionnaire version. Free text needs an explicit 
 
 A successful server deployment, an emulator submission, an actual device submission, and updated public privacy disclosures are separate verification outcomes. Check them separately.
 
+## Revalidate the contract when reusing it in another app
+
+A previously tested survey pattern still needs product-specific verification. Expose the survey only when the current backend supports its contract, check account-switch and stale-response behavior, and verify that an accepted submission changes the correct authoritative balance only once. Test both repeated request identifiers and new identifiers for the same completed entitlement.
+
+Check privacy disclosures and the applicable policy version separately from the code release. Verify actual text input, font coverage, long input clipping, and native keyboard behavior on target devices. A successful emulator or server test cannot establish every mobile interaction.
+
 ## Limits
 
 An incentive can change who answers, and a survey is not a representative sample by default. Report that limitation and do not claim compliance or improved participation without evidence.
