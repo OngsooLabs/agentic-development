@@ -27,6 +27,12 @@ For a card interface, compare fit, fill, and subject-aware framing inside the sa
 
 Capture representative states with stable inputs, including crowded HUDs, transitions, and accelerated playback. Check gameplay outcome equivalence separately when changing presentation code. Test-only state injection should not modify saved player progress. Record source versions and capture-process failures; a large screenshot count is not itself a quality score.
 
+## Treat background composition as an interface constraint
+
+Before generating a narrative illustration, reserve the intended text area in the actual screen composition. For a battle backdrop, establish the ground plane, horizon, actor scale, and movement space across the background set. For a menu, reduce competing detail where controls and text will appear.
+
+These are layout-specific constraints, not universal percentages. Composite the image with actual panels, long localized text, and representative actors before accepting it. Check extreme poses and viewport cropping; approval of the standalone artwork does not establish that every gameplay state fits.
+
 ## Limits
 
 This is a workflow pattern, not evidence that a particular AI tool saves time or produces better UI than manual design. A rendered mockup alone cannot validate touch usability.
