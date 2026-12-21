@@ -69,6 +69,14 @@ Specify withdrawal semantics explicitly. Blocking future visits and refreshes do
 
 For local tests, separate account-private storage from a minimal shared publication store. Two simulated accounts can exercise publishing, visiting, updating, and withdrawal without rebuilding the entire production database. This validates the scenario in that local environment, not the live service's access rules or cross-device behavior.
 
+## Recheck visibility when eligibility changes
+
+Consider a shared gallery. Restoring a session should retrieve the current sharing choice. Replaying a terms receipt should leave a private sketch private. Test a second restoration while a publication request is pending so the client cannot mistake an unresolved operation for permission to start another one.
+
+Now change the owner's eligibility after a sketch has been published. If the policy calls for withdrawal, inspect the saved visibility, a direct visit through an old link, and a cached listing viewed by another account. Decide which identifying fields may remain. A disabled publish button covers only the next request from that screen.
+
+A local override can test button behavior. A service test can exercise withdrawal and a second account's view. Both may bypass the adapter that translates an external signal into a policy decision. Record that gap explicitly when the adapter has yet to run on a device.
+
 ## Preserve value across unit migrations
 
 If a game changes the displayed currency unit without intending to change purchasing power, transform balances, costs, and rewards together. Compare representative progression calculations before and after the conversion. Mark the stored unit so a repeated load and save does not apply the conversion twice.

@@ -36,6 +36,22 @@ When an experimental match format becomes a shared gameplay implementation, comp
 
 Check that an intentionally incorrect rule causes the relevant test to fail. When extending campaign content, also compare established encounters before and after the addition. Different simulated decision policies can help reveal difficulty sensitivity, but they do not establish the abilities or preferences of human players.
 
+## What can a player change after losing?
+
+Imagine a player who loses to a shielded opponent. They can swap an attack for a shield breaker, save a skill for the shield, or spend resources on a stronger weapon. A win on the next attempt leaves the cause ambiguous if all three changed together.
+
+Replay a set of encounters from the same starting collection. Pair each comparison by opponent and random seed. Change one factor at a time.
+
+| Comparison | Hold fixed | Question |
+| --- | --- | --- |
+| Swap one card of equal cost | Growth budget and play policy | Does preparation offer a counter? |
+| Change when a skill is used | Deck and growth budget | Can a decision during combat change the outcome? |
+| Buy an upgrade | Deck and play policy | How much does spending alone change the odds? |
+
+Report wins gained and wins lost in each pairing. A small average difference can hide a useful counter that trades strength in one matchup for weakness in another. If nearly every run wins, include encounters closer to the point of failure and report them separately.
+
+Then watch an unaided first loss. Ask what the player thinks happened before suggesting a fix. Record what they inspect, what they change, and whether they try again. A counter that works in simulation but leaves no visible clue gives the designer a specific feedback problem to investigate.
+
 ## Limits
 
 This is a validation framework, not a claim that any specific presentation sequence improves retention. Audio assets, timing, and camera movement still require actual in-game testing.

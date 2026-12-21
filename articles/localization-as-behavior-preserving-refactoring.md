@@ -22,6 +22,12 @@ Use representative captures for long labels, dense screens, dialogs, and dynamic
 
 Keep baseline failures and capture-process errors visible. A screenshot without visible clipping is not proof that touch interaction or every language works.
 
+## Trace one locale from installation to a live switch
+
+Pick a supported language whose script differs from the default. Can a player read its name in the language picker before selecting it? Leave a user-created item unnamed, change languages, and revisit the item through search, a detail page, and a ranking list. The generated fallback name should follow the interface language. A name typed by a player should survive the switch unchanged.
+
+Check three artifacts independently. Inspect the language resources in the packaged application, the language declaration in the final merged manifest or application bundle, and the storefront listing for that exact release. A declaration in an intermediate module can disappear during packaging. A listing can change before a new binary reaches a device. Record which build was installed when checking first launch and the system language selector.
+
 ## Limits
 
 Byte-for-byte comparison is appropriate for output intended to remain unchanged. It does not judge translation quality or naturalness. Human language review and target-device usability remain separate.

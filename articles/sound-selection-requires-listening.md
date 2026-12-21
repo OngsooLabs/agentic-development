@@ -16,6 +16,12 @@ Listen in context: play the effect over the game's actual music and action, repe
 
 Use AI or automated analysis for organization and measurable properties when available, but do not describe a model as having listened to audio unless the specific tool and input path support that claim.
 
+## Check whether the preview can trigger the cue
+
+A quiet preview can have two causes. The sound may be masked by the mix, or the event that starts it may never fire. For a reaction tied to damage as a share of health, preview a hit just below the boundary and one just above it. Log which event fired. A fixed hit can stop reaching the boundary as the preview character grows stronger.
+
+Next, play a full encounter at each supported speed. Listen for a recurring cue that hides a rarer one. Try muting only the frequent source while keeping its visual feedback, then ask a listener to identify the important event without prompting. Repeat on the intended speaker. This gives a reason to change the trigger, level, or mix before replacing a recording.
+
 ## Limits
 
 Paid audio is not automatically better than free audio, and this process does not establish a particular tool's listening capabilities. Listening judgments should be revisited in the final game mix.

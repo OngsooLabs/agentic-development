@@ -10,6 +10,7 @@ These articles turn development observations and design discussions into general
 
 | Question | Article |
 | --- | --- |
+| How can one studio site support games with distinct identities? | [One Studio Website for Games That Look Nothing Alike](articles/studio-and-game-identity.md) |
 | How can a game economy be simulated before real monetization? | [Simulating Game Progression Before Monetizing It](articles/simulating-game-progression-economies.md) |
 | How should account deletion be authorized, executed, and verified? | [Account Deletion Is a Staged Operation, Not a Single API Call](articles/account-deletion-as-a-staged-operation.md) |
 | How can combat effects communicate mechanics clearly? | [Combat Effects Are a Visual Language, Not Just Decoration](articles/combat-effects-as-visual-language.md) |

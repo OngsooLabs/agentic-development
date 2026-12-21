@@ -30,6 +30,14 @@ A pose sheet should communicate state even when its details disappear at the int
 
 Inspect character-relative left and right when placing asymmetric marks or costume parts. Verify joint motion and the geometry of rigid objects: a straight sword should have a continuous blade and grip axis. When requesting a localized correction, compare the entire result with the approved reference because the generation process may change unrelated features.
 
+## Track objects across the cut
+
+A costume sheet tells an artist how to draw a brass key. The script tells them who should have it. In an illustrative sequence, a courier drops the key, a gardener picks it up, and a later illustration shows the gardener unlocking a gate. The scene reads differently if the key is still hanging from the courier’s belt.
+
+Review the last frame before the transfer, the line that explains it, and the first frame that relies on it. If an illustration stays on screen for several lines, check its pose against each one. A still of someone seated may work for the start of a conversation and contradict its final action.
+
+After an edit, inspect the changed area and the full sequence with captions. A pixel comparison can flag unrelated changes. Reading the sequence is how a reviewer notices a missing handoff or an impossible second copy.
+
 ## Limits
 
 Generated pose sheets can still require manual cleanup, rigging, or redraws. This workflow does not establish that a particular image model can guarantee pixel-perfect pose alignment.
