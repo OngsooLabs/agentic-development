@@ -28,6 +28,14 @@ Now reverse the order of two rewards, a rare item and a bundle of common copies.
 
 For each profile, report the first day it reaches each milestone and the share that never reaches it during the simulation. A median calculated only among successful runs can make a slower progression path look faster.
 
+## Let retries change who reaches the next encounter
+
+A model that waits for a target win rate before advancing assumes a patient player. Someone who retries immediately can reach a later encounter with fewer resources and a weaker collection. A streak of losses there may have begun with an unusually early win several encounters back.
+
+Run the same reward schedule with a waiting policy and a retry policy. At each first clear record attempts, elapsed days, deck strength, and unused resources. Include players who never clear the encounter. Compare the next encounter twice, first with the states each policy produced and then with matched starting strength.
+
+The same distinction matters for bundles. Converting every reward into a common currency gives a nominal comparison. To test whether a bundle actually saves time, start from the same inventory, spend the same amount in each run, and measure time to the next useful upgrade. Report leftover resources that could not be spent because another ingredient was missing.
+
 ## Distinguish simulated purchases from real commerce
 
 A test purchase service can exercise product limits, subscription periods, daily claims, reward presentation, and rejected operations. It cannot establish willingness to pay, store receipt correctness, refunds, or production entitlement settlement.

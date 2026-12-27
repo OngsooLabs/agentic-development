@@ -16,6 +16,14 @@ Use code to normalize records, deduplicate retries, and calculate totals and den
 
 Do not add platform-specific active-user counts or revenue fields without checking their definitions, overlap, currency, and reporting period. A report with a partial failure can still contain useful data, but its conclusions must be scoped to the available sources.
 
+## Check who can emit the numerator
+
+A cooperative match can produce one start from the host and one finish from every participant. Every finish may describe a real player, yet dividing those finishes by match starts gives a misleading completion rate. Decide whether the question concerns matches or participants. For match counts, use one reporter or deduplicate by match identity. For participant counts, collect a matching start for each participant.
+
+Also test a saved attempt that was prepared but never started. Resume it, close it, and resume again. Look for a terminal event without a start and for duplicate starts. A local flag can show that the application attempted to send an event. Confirm arrival separately in the collected data.
+
+Mark the instrumentation change by build and isolate automated device traffic. A shift at that boundary can reflect the new counting rule even if player behavior stays the same.
+
 ## Give AI a bounded role
 
 Provide the assistant with metric definitions, collection coverage, release metadata, and calculation outputs. Ask it to identify anomalies, formulate hypotheses, and explain what is missing. Do not ask it to invent missing rows or calculate business performance from incomplete data as if coverage were complete.

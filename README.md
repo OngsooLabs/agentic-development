@@ -10,6 +10,7 @@ These articles turn development observations and design discussions into general
 
 | Question | Article |
 | --- | --- |
+| How can a battle be reproduced across devices and checked by a service? | [How to Test a Battle Replay Across Devices](articles/testing-battle-replays.md) |
 | How can one studio site support games with distinct identities? | [One Studio Website for Games That Look Nothing Alike](articles/studio-and-game-identity.md) |
 | How can a game economy be simulated before real monetization? | [Simulating Game Progression Before Monetizing It](articles/simulating-game-progression-economies.md) |
 | How should account deletion be authorized, executed, and verified? | [Account Deletion Is a Staged Operation, Not a Single API Call](articles/account-deletion-as-a-staged-operation.md) |

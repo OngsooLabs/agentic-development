@@ -56,6 +56,12 @@ A native dependency installation can succeed while the subsequent archive fails 
 
 Run a non-uploading build first, then verify native compilation, archive, signing, artifact inspection, store processing, and device behavior separately. A fix committed after a failed build is not a successful build. A debug-signed mobile test package is not a store release candidate.
 
+## Test repeated declarations for contradictions
+
+A release page can contain the expected version in the body and an old one in the header. A search for the expected string passes in both the broken and corrected versions.
+
+Identify which fields declare the current version for that page. Require the fields to exist, collect their values, and compare each with the value for that specific route and language. Exclude dates in historical examples. Keep a fixture with one current declaration and one stale declaration to show that the check catches the original failure. After deployment, compare the served page with the build output as a separate check.
+
 ## Report evidence by environment
 
 | Evidence | Supports | Does not establish |

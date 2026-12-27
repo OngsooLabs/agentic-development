@@ -33,6 +33,12 @@ Before generating a narrative illustration, reserve the intended text area in th
 
 These are layout-specific constraints, not universal percentages. Composite the image with actual panels, long localized text, and representative actors before accepting it. Check extreme poses and viewport cropping; approval of the standalone artwork does not establish that every gameplay state fits.
 
+## Give two kinds of progress different visual weight
+
+Suppose a card has a rank and a level within that rank. A bright ornamental border can make a small level increase look like a promotion. Try reserving the strongest contrast for rank and showing level with quieter filled and hollow marks. Break the line behind the marks so a hollow shape stays legible.
+
+Make two pairs with identical artwork. In the first, compare a higher rank with a lower rank whose level marks are full. In the second, hold rank constant and change only the level. Ask which card ranks higher, then which is further along within its rank. Record errors separately. If the second comparison fails on the smallest tile, consider moving that detail into the expanded view.
+
 ## Limits
 
 This is a workflow pattern, not evidence that a particular AI tool saves time or produces better UI than manual design. A rendered mockup alone cannot validate touch usability.

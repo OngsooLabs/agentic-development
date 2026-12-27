@@ -52,6 +52,14 @@ Report wins gained and wins lost in each pairing. A small average difference can
 
 Then watch an unaided first loss. Ask what the player thinks happened before suggesting a fix. Record what they inspect, what they change, and whether they try again. A counter that works in simulation but leaves no visible clue gives the designer a specific feedback problem to investigate.
 
+## When the deck owns the choice
+
+Consider a shield card that can either heal its owner or interrupt an opponent. If the player can save both versions in different decks, upgrading the shared card should preserve each deck's choice. Reload both presets and inspect what the battle actually equips. If a second card requires healing, check whether the deck editor accepts the combo only with the healing variant selected.
+
+A useful balance question is where each option changes the outcome. Compare both variants against the same opponents with the same starting strength and paired seeds. Look at matchups separately. An average near zero could mean the options are interchangeable, or that each is valuable against a different opponent.
+
+Inspect the baseline win rates before tuning. If almost every trial ends in defeat, even a useful option may look inert. Repeat near the point where either side can win and keep the original results visible.
+
 ## Limits
 
 This is a validation framework, not a claim that any specific presentation sequence improves retention. Audio assets, timing, and camera movement still require actual in-game testing.

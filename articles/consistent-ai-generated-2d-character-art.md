@@ -38,6 +38,12 @@ Review the last frame before the transfer, the line that explains it, and the fi
 
 After an edit, inspect the changed area and the full sequence with captions. A pixel comparison can flag unrelated changes. Reading the sequence is how a reviewer notices a missing handoff or an impossible second copy.
 
+## Use a pose sheet to decide when separate images are worth making
+
+A wide cloak can leave a character's face only a few pixels tall in a shared sheet. Crop the widest attack and the tallest standing pose, remove transparent margins, and place both at the intended camera scale. Compare a stable feature such as head width. Scaling each crop to fill its own rectangle may make the character shrink during the attack.
+
+If the silhouette works but the face breaks up, keep the sheet as the pose reference and request individual images for the affected poses. Align them to a common ground point and character scale. Flip through the sequence on the game background and check the planted foot, face, weapon tip, and outer edge of the cloak. Extra resolution helps only if the shipped texture retains it.
+
 ## Limits
 
 Generated pose sheets can still require manual cleanup, rigging, or redraws. This workflow does not establish that a particular image model can guarantee pixel-perfect pose alignment.
